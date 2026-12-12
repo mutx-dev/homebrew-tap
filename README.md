@@ -4,14 +4,16 @@
 
 Rehearse a merge across Git worktrees and test which combination passes. The [Mac app](https://mutx.dev) needs macOS 14 or newer and Git 2.43 or newer.
 
-Review the [cask](Casks/mutx-desktop.rb) and [release checksums](https://github.com/mutx-dev/mutx-dev/releases/download/v2.0.0/SHA256SUMS). If your Homebrew version asks you to trust the cask, run `brew tap mutx-dev/tap` and `brew trust --cask mutx-dev/tap/mutx-desktop` before installing.
+Review the [cask](Casks/mutx-desktop.rb) and [release checksums](https://github.com/mutx-dev/mutx-dev/releases/download/v2.0.1/SHA256SUMS). If your Homebrew version asks you to trust the cask, run `brew tap mutx-dev/tap` and `brew trust --cask mutx-dev/tap/mutx-desktop` before installing.
 
 ```sh
 brew install --cask mutx-dev/tap/mutx-desktop
-open -a MUTX --args --sample
+open -a MUTX
 ```
 
-In the **Soundcheck** sample, press **⌘↩** and run the sample check. The vocals and master edits pass separately and fail together.
+Press **⌘O** to open a project or **⌘L** to find repositories in your code folders. See the [guide](https://mutx.dev/docs) for details.
+
+To upgrade an existing installation, run
 
 ```sh
 brew upgrade --cask mutx-dev/tap/mutx-desktop
