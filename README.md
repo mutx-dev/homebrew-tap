@@ -23,12 +23,4 @@ To update the cask, use a published [MUTX release](https://github.com/mutx-dev/m
 
 ## Legacy CLI
 
-The separate [mutx formula](Formula/mutx.rb) installs the 1.x Python CLI and Textual interface for the [original control plane](https://github.com/mutx-dev/mutx-dev/tree/legacy/control-plane-1.x). The Mac app works independently of these tools.
-
-```sh
-brew tap mutx-dev/tap
-brew install mutx
-mutx --help
-```
-
-The legacy CLI reads its own configuration from `~/.mutx/config.json`. Keep its formula test offline.
+The [mutx formula](Formula/mutx.rb) installed the 1.x Python CLI and Textual interface for the [original control plane](https://github.com/mutx-dev/mutx-dev/tree/legacy/control-plane-1.x). That service is retired, so the formula is disabled and `brew install mutx` explains where to go instead. Existing installs can be removed with `brew uninstall mutx`. The Mac app above is the current MUTX.
