@@ -8,6 +8,8 @@ class Mutx < Formula
   license "MIT"
   version "1.2.0"
 
+  disable! date: "2026-12-13", because: "is for the retired MUTX control plane; install the Mac app with `brew install --cask mutx-dev/tap/mutx-desktop`"
+
   depends_on "python@3.12"
 
   resource "anyio" do
