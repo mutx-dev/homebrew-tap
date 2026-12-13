@@ -2,7 +2,7 @@
 
 ## MUTX for Mac
 
-Rehearse a merge across Git worktrees and test which combination passes. The [Mac app](https://mutx.dev) needs macOS 14 or newer and Git 2.43 or newer.
+Clean up the worktrees, temp workspaces, test folders and caches that coding agents leave on your Mac, with Undo for every step. The [Mac app](https://mutx.dev) needs macOS 14 or newer and Git 2.43 or newer.
 
 Review the [cask](Casks/mutx-desktop.rb) and [release checksums](https://github.com/mutx-dev/mutx-dev/releases/download/v2.0.1/SHA256SUMS). If your Homebrew version asks you to trust the cask, run `brew tap mutx-dev/tap` and `brew trust --cask mutx-dev/tap/mutx-desktop` before installing.
 
