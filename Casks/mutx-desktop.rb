@@ -1,12 +1,12 @@
 # frozen_string_literal: true
 
 cask "mutx-desktop" do
-  version "2.1.3"
-  sha256 "f08311abaeda896080e4f72442358ace17a561064b7786f372ef1a7e864b733a"
+  version "3.0.0"
+  sha256 "90f33523e326b00bede903dab4fd96805c2d67753fbc8130c2e40ac996dc4692"
 
   url "https://github.com/mutx-dev/mutx-dev/releases/download/v#{version}/MUTX-#{version}-macOS-universal.dmg"
   name "MUTX"
-  desc "Clean up worktrees, temp workspaces and caches left by coding agents"
+  desc "Clean up old builds, caches and idle worktrees"
   homepage "https://mutx.dev/"
 
   depends_on macos: :sonoma

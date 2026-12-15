@@ -1,14 +1,14 @@
 class Mutx < Formula
   include Language::Python::Virtualenv
 
-  desc "Operator CLI and Textual TUI for the MUTX control plane"
+  desc "Retired MUTX command-line package"
   homepage "https://mutx.dev"
   url "https://codeload.github.com/mutx-dev/mutx-dev/tar.gz/9ec823b5171b20d407827c0cd67b79fc461ce52f"
   sha256 "8fefd7096ac43e22dd35d13daeaca752da75510916fe72df2276d4680226275b"
   license "MIT"
   version "1.2.0"
 
-  disable! date: "2026-12-13", because: "is for the retired MUTX control plane; install the Mac app with `brew install --cask mutx-dev/tap/mutx-desktop`"
+  disable! date: "2026-12-13", because: "is retired. Install the Mac app with `brew install --cask mutx-dev/tap/mutx-desktop`"
 
   depends_on "python@3.12"
 

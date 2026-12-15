@@ -2,25 +2,27 @@
 
 ## MUTX for Mac
 
-Clean up the worktrees, temp workspaces, test folders and caches that coding agents leave on your Mac, with Undo for every step. The [Mac app](https://mutx.dev) needs macOS 14 or newer and Git 2.43 or newer.
-
-Review the [cask](Casks/mutx-desktop.rb) and [release checksums](https://github.com/mutx-dev/mutx-dev/releases/latest/download/SHA256SUMS). If your Homebrew version asks you to trust the cask, run `brew tap mutx-dev/tap` and `brew trust --cask mutx-dev/tap/mutx-desktop` before installing.
+[MUTX](https://mutx.dev/) helps you find what’s filling your Mac and clean up old builds, caches and idle worktrees. It runs locally on macOS 14 and later, on Apple silicon and Intel. Worktree cleanup requires Git 2.43 or later.
 
 ```sh
 brew install --cask mutx-dev/tap/mutx-desktop
 open -a MUTX
 ```
 
-Press **⌘O** to open a project or **⌘L** to find repositories in your code folders. See the [guide](https://mutx.dev/docs) for details.
+If Homebrew asks you to trust the cask, first check the [cask](Casks/mutx-desktop.rb) and [release checksums](https://github.com/mutx-dev/mutx-dev/releases/latest/download/SHA256SUMS). You can grant trust to this cask with `brew tap mutx-dev/tap` and `brew trust --cask mutx-dev/tap/mutx-desktop`.
 
-To upgrade an existing installation, run
+Choose **Scan my Mac** to get started. **Sweep** handles everyday clutter. **Deep** adds builds, dependencies and browser caches for review. **MOAB** can verify whole projects and offers a separate review for apps, copies and personal files. Use **Activity** to put eligible items back before emptying Trash.
+
+[Mac guide](https://mutx.dev/docs) · [Cleanup rules](https://github.com/mutx-dev/mutx-dev/blob/main/docs/tidy.md) · [Bollard](https://getbollard.pages.dev/), the optional companion that helps protect busy folders
+
+## Upgrade
 
 ```sh
 brew upgrade --cask mutx-dev/tap/mutx-desktop
 ```
 
-To update the cask, use a published [MUTX release](https://github.com/mutx-dev/mutx-dev/releases). Check the universal DMG against its signed app, stapled ticket and published SHA-256 manifest. Change only `version` and `sha256` in [Casks/mutx-desktop.rb](Casks/mutx-desktop.rb) unless the package format changes.
+The 1.x formula is retired. The current app includes its own command line. Run `/Applications/MUTX.app/Contents/MacOS/MUTX --help` for options.
 
-## Legacy CLI
+## Maintainers
 
-The [mutx formula](Formula/mutx.rb) installed the 1.x Python CLI and Textual interface for the [original control plane](https://github.com/mutx-dev/mutx-dev/tree/legacy/control-plane-1.x). That service is retired, so the formula is disabled and `brew install mutx` explains where to go instead. Existing installs can be removed with `brew uninstall mutx`. The Mac app above is the current MUTX.
+Update the cask from a [published release](https://github.com/mutx-dev/mutx-dev/releases). Check the universal DMG against the release manifest, notarization ticket and app signature before updating the version and checksum.
