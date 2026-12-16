@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "mutx-desktop" do
-  version "3.0.1"
-  sha256 "b1b125279d82894c8d076fa4c7bd4635fd2c1513c0721afcf405e37c9444187e"
+  version "3.0.2"
+  sha256 "df8119c7fb44dbb32d50a5306c444217732c7f78ac32c55443a16b77674e318d"
 
   url "https://github.com/mutx-dev/mutx-dev/releases/download/v#{version}/MUTX-#{version}-macOS-universal.dmg"
   name "MUTX"
